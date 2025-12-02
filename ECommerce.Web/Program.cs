@@ -15,9 +15,12 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using StackExchange.Redis;
+
 using System.Threading.Tasks;
 
 namespace ECommerce.Web
+
+
 {
     public class Program
     {
